@@ -33,7 +33,9 @@ my_chart.data.add_row(["Robert", 4])
 my_chart.data.add_row(["Daniel", 2.5])
 ```
 If you will be pulling JSON data from another endpoint in your application, just specify the url in the **data_url** variable
+```python
 my_chart.data_url = url_for('data'))
+```
 
 ## Including Charts in Templates
 Create your chart and send it to the template
