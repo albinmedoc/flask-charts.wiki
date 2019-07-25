@@ -48,7 +48,6 @@ On every page where there will be charts, you must include **{{ init_charts }}**
 <head>
     <meta charset="UTF-8">
     <title>Flask-Charts Example</title>
-    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
     {{ init_charts }}
 </head>
 ```
