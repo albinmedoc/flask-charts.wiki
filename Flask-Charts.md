@@ -1,5 +1,3 @@
-# Flask-Charts
-
 ## Setup
 Google charts are controlled through a **GoogleCharts** instance
 ```python
