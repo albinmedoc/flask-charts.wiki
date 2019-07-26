@@ -23,7 +23,7 @@ from flask_charts import GenericChart
 my_chart = GenericChart("PieChart", "my_chart")
 ```
 
-## Adding Data to a Chart
+### Adding Data to a Chart
 You can populate the chart using the **addColumn** and **addRows** methods on the chart.data
 ```python
 my_chart.data.add_column("string", "Person")
@@ -32,12 +32,18 @@ my_chart.data.add_row(["Albin", 3])
 my_chart.data.add_row(["Robert", 4])
 my_chart.data.add_row(["Daniel", 2.5])
 ```
-If you will be pulling JSON data from another endpoint in your application, just specify the url in the **data_url** variable
+If you will be pulling JSON data from another endpoint, just specify the url in the **data_url** variable
 ```python
 my_chart.data_url = url_for("data"))
 ```
 
-## Adding Event Handlers to a chart
+### Auto refresh chart data
+If you are pulling data from an url you can specify how often the data will refresh
+```python
+my_chart.refresh = 5000 # 5 seconds intervals
+```
+
+### Adding Event Handlers to a chart
 In python you have to select a event type and a javascript callback function
 ```python
 my_chart.add_event_listener("select", "my_function")
