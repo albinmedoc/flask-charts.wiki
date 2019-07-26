@@ -34,7 +34,19 @@ my_chart.data.add_row(["Daniel", 2.5])
 ```
 If you will be pulling JSON data from another endpoint in your application, just specify the url in the **data_url** variable
 ```python
-my_chart.data_url = url_for('data'))
+my_chart.data_url = url_for("data"))
+```
+
+## Adding Event Handlers to a chart
+In python you have to select a event type and a javascript callback function
+```python
+my_chart.add_event_listener("select", "my_function")
+```
+In the callback function you can do whatever you want
+```javascript
+function my_function(){
+    alert("You selected a value in the chart");
+}
 ```
 
 ## Including Charts in Templates
